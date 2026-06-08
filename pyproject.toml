@@ -1,0 +1,5 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = ["download_worker.py", "form.ui", "playlist_api.py", "playlist_worker.py", "setup_checker.py", "video_info_worker.py", "widget.py", "youtube_api.py"]
